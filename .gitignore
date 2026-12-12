@@ -1,0 +1,9 @@
+# data file (the notebook downloads it from UCI)
+*.xls
+*.zip
+# saved model (created when the notebook runs)
+*.joblib
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
